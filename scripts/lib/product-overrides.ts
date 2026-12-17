@@ -120,10 +120,35 @@ export const PRODUCT_OVERRIDES: ProductOverride[] = [
   },
   { source: "Silca Hot wax X", longevityNames: ["Hot Wax X"] },
   { source: "Silca Super Secret Drip", longevityNames: ["Silca SS drip 1.0"] },
-  { source: "Rex Black Diamond Wax - 4+1 Mix", longevityNames: ["Rex Wax Race Blend (4+1)"] },
+
+  // --- Rex Black Diamond Wax: two generations, named differently per table ---
+  // The block table says "(Gen 1)" / "Gen 2", the sheet 1 summary tables say
+  // "(2025 Blend)" / "(2026 Blend)". The longevity rows were measured with Gen 1.
   {
-    source: "Rex Black Diamond Wax - 11+1 mix",
+    source: "Rex Black Diamond Wax - 4+1 Mix (Gen 1)",
+    name: "Rex Black Diamond Wax - 4+1 Mix Gen 1",
+    note: "2025 Blend",
+    summaryName: "Rex Black Diamond Wax - 4+1 Mix (2025 Blend)",
+    longevityNames: ["Rex Wax Race Blend (4+1)"],
+  },
+  {
+    source: "Rex Black Diamond Wax - 11+1 mix (Gen 1)",
+    name: "Rex Black Diamond Wax - 11+1 Mix Gen 1",
+    note: "2025 Blend",
+    summaryName: "Rex Black Diamond Wax - 11+1 mix (2025 Blend)",
     longevityNames: ["Rex Wax - Training blend (11+1)"],
+  },
+  {
+    source: "REX Black Diamond 4+1 Mix Gen  2",
+    name: "Rex Black Diamond Wax - 4+1 Mix Gen 2",
+    note: "2026 Blend",
+    summaryName: "REX Black Diamond 4+1 Mix (2026 Blend)",
+  },
+  {
+    source: "REX Black Diamond 11+1 Mix Gen  2",
+    name: "Rex Black Diamond Wax - 11+1 Mix Gen 2",
+    note: "2026 Blend",
+    summaryName: "REX Black Diamond 11+1 Mix (2026 Blend)",
   },
 
   // --- No main test: these products appear only on the longevity sheet ---
@@ -144,6 +169,12 @@ export const PRODUCT_OVERRIDES: ProductOverride[] = [
     costPackageAUD: 65,
   },
   { source: "Silca SS drip 2.0", name: "Silca Super Secret Drip 2.0", category: "wax drip" },
+  // data.csv cannot hold the quotes in the workbook's name.
+  {
+    source: 'Ceramic Speed "Speed" Wax',
+    name: "CeramicSpeed Speed Wax",
+    category: "immersive wax",
+  },
 
   // --- Name cell carries no category font colour, or one that means something else ---
   { source: "Immersive Wax + Wax Drip Combo (Silca)", category: "other" },
